@@ -1,0 +1,36 @@
+{  "comment": "the first imae size must be 700*950 and the other are 700*650",
+    "topDestinations": [
+      {
+        "title": "Temple Of Tooth",
+        "image": "royalwin/images/destination/tp1.jpg",  
+        "type": "large",
+        "location": "Kandy, Sri Lanka"
+      },
+      {
+        "title": "Galle ",
+        "image": "royalwin/images/destination/tp2.jpg",
+        "type": "small",
+        "location": "Galle, Sri Lanka"
+      },
+      {
+        "title": "Ancient Cave Temple",
+        "image": "royalwin/images/destination/tp3.jpg",
+        "type": "small",
+        "location": "Dambulla, Sri Lanka" 
+      },
+      {
+        "title": "Colombo City",
+        "image": "royalwin/images/destination/tp4.jpg",
+        "type": "small",
+        "location": "Colombo, Sri Lanka"
+      },
+      {
+        "title": "Lake Gregory",
+        "image": "royalwin/images/destination/tp5.jpg",
+        "type": "small",
+        "location": "Nuwara Eliya , Sri Lanka"
+      }
+    ]
+    
+  }
+  

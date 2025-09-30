@@ -1,0 +1,92 @@
+<div id="preloader">
+        <div id="status"></div>
+        @if(session('success'))
+    <div class="alert alert-success text-center mt-3">
+        {{ session('success') }}
+    </div>
+@endif
+
+@if(session('error'))
+    <div class="alert alert-danger text-center mt-3">
+        {{ session('error') }}
+    </div>
+@endif
+
+    </div>
+<header class="main_header_area">
+        <div class="header-content py-1 bg-theme">
+            <div class="container d-flex align-items-center justify-content-between">
+                <div class="links">
+                    <ul>
+                      <!--  <li><a href="#" class="white"><i class="icon-calendar white"></i> Thursday, Mar 26, 2021</a></li>
+                        <li><a href="#" class="white"><i class="icon-location-pin white"></i>  Hollywood, America</a></li>
+                        <li><a href="#" class="white"><i class="icon-clock white"></i> Mon-Fri: 10 AM – 5 PM</a></li>-->
+                    </ul>
+                </div>
+                <div class="links float-right">
+                    <ul>  
+                        <li><a href="https://www.facebook.com/share/1DGmgRCRmc/?mibextid=wwXIfr"class="white"><i class="fab fa-facebook" aria-hidden="true"></i></a></li>
+                        <li>
+                            <a href="https://www.instagram.com/steelo_srilanka?igsh=MTI5bXBhMm83aWN1dA%3D%3D&utm_source=qr" class="white">
+                              <i class="fab fa-instagram" aria-hidden="true"></i>
+                            </a>
+                          </li>
+
+                          <li>
+                            <a href="https://www.tiktok.com/@steelo_srilanka?_t=ZP-8zzXGS225nT&_r=1" class="white">
+                              <i class="fab fa-tiktok" aria-hidden="true"></i>
+                            </a>
+                          </li>
+                         
+                       
+                     <!--   <li><a href="#" class="white"><i class="fab fa-linkedin " aria-hidden="true"></i></a></li>-->
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- Navigation Bar -->
+        <div class="header_menu" id="header_menu">
+            <nav class="navbar navbar-default">
+                <div class="container">
+                    <div class="navbar-flex d-flex align-items-center justify-content-between w-100 pb-3 pt-3">
+                        <!-- Brand and toggle get grouped for better mobile display -->
+                        <div class="navbar-header">
+                        <a class="navbar-brand" href="{{ url('/') }}">
+                        <img style="height:100px;" src="{{ asset('royalwin/images/logo.png') }}" alt="image">
+                        </a>
+
+                        </div>
+                        <!-- Collect the nav links, forms, and other content for toggling -->
+                        <div class="navbar-collapse1 d-flex align-items-center" id="bs-example-navbar-collapse-1">
+                            <ul class="nav navbar-nav" id="responsive-menu">
+                                <li class="dropdown submenu active">
+                                    <a href="/" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" style="color: #00cdfe;">Home</a>
+
+                                </li>
+
+                                <a href="/aboutus">About Us</a>
+
+                                <li class="submenu dropdown">
+                                    <a href="/tourpackages" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Tour Packages </i></a> 
+                                </li>
+                                <li class="submenu dropdown">
+                                    <a href="/contactus" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Contact Us </a>                                  
+                                </li>
+                                
+                               <!-- <li class="search-main"><a href="#search1" class="mt_search"><i class="fa fa-search"></i></a></li> -->
+                            </ul>
+                        </div><!-- /.navbar-collapse -->   
+                        <div class="register-login d-flex align-items-center maincolor">
+                            <a  href="#" data-bs-toggle="modal" data-bs-target="#exampleModal" class="me-3">
+                              <!--  <i class="icon-user"></i> Login/Register -->
+                            </a>
+                            <a href="/booking" class="nir-btn white maincolor">Book Now</a>
+                        </div> 
+
+                        <div id="slicknav-mobile"></div>
+                    </div>
+                </div><!-- /.container-fluid --> 
+            </nav>
+        </div>
+        <!-- Navigation Bar Ends -->
+    </header>
