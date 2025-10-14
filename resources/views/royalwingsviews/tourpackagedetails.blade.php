@@ -166,7 +166,7 @@
                     <div class="trend-content mb-5 pb-2 px-5">
                         <h5 class="mb-1 theme">Love Where Your're Going</h5>
                         <h2><a href="/tourpackage">Explore Your Life, <span class="theme1"> Travel Where You Want!</span></a></h2>
-                        <p>With STEELO Sri Lanka, your dream getaway is just a step away. From relaxing beaches to thrilling adventures, we’ll take you wherever your heart desires — in comfort and style.</p>
+                        <p>With Steelo Tours & Holidays, your dream getaway is just a step away. From relaxing beaches to thrilling adventures, we’ll take you wherever your heart desires — in comfort and style.</p>
                     </div>
                     <div class="video-button text-center position-relative">
                          <div class="call-button text-center">

@@ -7,7 +7,7 @@ use Illuminate\Http\Request;
 class ContactController extends Controller
 {
     public function index()
-    { $title = "Steelo (Pvt) | ContactUs  ";
+    { $title = "Steelo Tours & Holidays| ContactUs  ";
         return view('royalwingsviews.contactus')->with('title', $title);
     }
 }

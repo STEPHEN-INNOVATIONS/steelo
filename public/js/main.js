@@ -3231,7 +3231,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = ({
   metaInfo: {
     title: 'Admin',
-    titleTemplate: '%s | Steelo (Pvt)'
+    titleTemplate: '%s | Steelo Tours & Holidays'
   },
   components: {
     app: _layouts_app_layout_vue__WEBPACK_IMPORTED_MODULE_0__["default"],

@@ -34,42 +34,46 @@
                             <h3 class="mb-1">INFORMATIONS ABOUT US</h3>
                             <p class="mb-0">"Get to know who we are, what we do, and how we make your journeys memorable."</p>
                         </div>
+
                         <div class="contact-info-content row mb-1">
-                            <div class="col-lg-4 col-md-6 mb-4">
-                                <div class="info-item bg-lgrey px-4 py-5 border-all text-center rounded">
-                                    <div class="info-icon mb-2">
-                                        <i class="fa fa-map-marker-alt theme"></i>
+                            <div class="col-lg-6 col-md-8 mx-auto mb-4">
+                                <div class="info-item bg-lgrey px-4 py-5 border-all text-center rounded shadow-sm">
+                                    <div class="info-icon mb-3">
+                                        <i class="fa fa-building theme fa-2x"></i>
                                     </div>
                                     <div class="info-content">
-                                        <h3>Office Location</h3>
-                                        <p class="m-0">A/B-1/47, Ranpokunagama,, Nittambuwa, Sri Lanka</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-4 col-md-6 mb-4">
-                                <div class="info-item bg-lgrey px-4 py-5 border-all text-center rounded">
-                                    <div class="info-icon mb-2">
-                                        <i class="fa fa-phone theme"></i>
-                                    </div>
-                                    <div class="info-content">
-                                        <h3>Phone Number</h3>
-                                        <p class="m-0">+94 77 773 3113</p>
-                                    
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-4 col-md-12 mb-4">
-                                <div class="info-item bg-lgrey px-4 py-5 border-all text-center rounded">
-                                    <div class="info-icon mb-2">
-                                        <i class="fa fa-envelope theme"></i>
-                                    </div>
-                                    <div class="info-content ps-4">
-                                        <h3>Email Address</h3>
-                                        <p class="m-0">steelosrilanka@gmail.com</p>                         
+                                        <h3 class="mb-2">Steelo Tours & Holidays</h3>
+                                        
+                                        <p class="mb-1">
+                                            <i class="fa fa-map-marker-alt theme me-2"></i>
+                                            A/B-1/47, Ranpokunagama, Nittambuwa, Sri Lanka
+                                        </p>
+                        
+                                        <p class="mb-1">
+                                            <i class="fa fa-phone theme me-2"></i>
+                                            Phone: <a href="tel:+94777733113" style="color: inherit;">+94 77 773 3113</a><br>
+                                            <i class="fa fa-phone theme me-2"></i>  Phone: <a href="tel:+94774633113" style="color: inherit;">+94 77 463 3113</a>
+                                        </p>
+
+                        
+                                        <p class="mb-1">
+                                            <i class="fa fa-envelope theme me-2"></i>
+                                            Email: 
+                                            
+                                            <a href="mailto:Info@steelosrilanka.com" style="color: inherit;">Info@steelosrilanka.com</a>
+                                        </p>
+                        
+                                        <p class="mb-0">
+                                            <i class="fa fa-globe theme me-2"></i>
+                                            Website: <a href="https://www.steelosrilanka.com" target="_blank" style="color: inherit;">www.steelosrilanka.com</a>
+                                        </p>
                                     </div>
                                 </div>
                             </div>
                         </div>
+                        
+
+                        
                         <div class="col-12">
                             <div class="map rounded overflow-hidden mb-md-4">
                                 <iframe
