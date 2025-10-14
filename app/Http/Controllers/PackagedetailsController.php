@@ -12,7 +12,7 @@ class PackagedetailsController extends Controller
 
 public function index($id)
 {
-    $title = "Steelo (Pvt) | Package Details"; 
+    $title = "Steelo Tours & Holidays | Package Details"; 
 
     $json = File::get(public_path('tours.json'));
     $tours = json_decode($json, true);

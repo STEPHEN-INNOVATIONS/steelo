@@ -66,7 +66,7 @@
 
 <!-- form main starts -->
 <div>
-<form action="#" method="GET" class="form-main">
+{{-- <form action="#" method="GET" class="form-main">
    <div class="section-shape section-shape1 top-0" style="background-image: url('{{ asset('royalwin/images/shape8.png') }}');"></div>
      <div class="container">
        <div class="row align-items-center form-content rounded position-relative ms-5 me-5">
@@ -116,7 +116,7 @@
             </div>
         </div>
     </div>
-</div>
+</div> --}}
 <!-- form main ends -->
 
 <!-- about-us starts -->
@@ -302,12 +302,12 @@
                 <div class="col-lg-6 ps-4">
                     <div class="about-content text-center text-lg-start">
                         <h4 class="theme d-inline-block mb-0">Get To Know Us</h4>
-                        <h2 class="border-b mb-2 pb-1">Welcome to STEELO (Pvt) – Your Gateway to Unforgettable Journeys!</h2>
-                        <p class="border-b mb-2 pb-2">Explore the world with STEELO (Pvt) TOURS We turn your travel dreams into reality with curated
-                            packages for every budget.Looking for a holiday in Sri Lanka? From pristine beaches to lush tea plantations and vibrant
+                        <h2 class="border-b mb-2 pb-1">Welcome to Steelo Tours & Holidays – Your Gateway to Unforgettable Journeys!</h2>
+                        <p class="border-b mb-2 pb-2">Explore the world with Steelo Tours & Holidays We turn your travel dreams into reality with curated
+                            packages for every budget . Looking for a holiday in Sri Lanka? From pristine beaches to lush tea plantations and vibrant
                             wildlife, we offer personalized itineraries for every traveler. Whether you seek adventure, relaxation, or culture,
                             we’ve got you covered.<br><br>Our global tours extend beyond Sri Lanka to stunning destinations worldwide. Luxury or 
-                            budget, we tailor every journey to your desires<br> Let STEELO TOURS be your trusted travel partner. Your dream holiday awaits!</p>
+                            budget, we tailor every journey to your desires<br> Let Steelo Tours & Holidays be your trusted travel partner. Your dream holiday awaits!</p>
                         <div class="about-listing">
                             <ul class="d-flex justify-content-between">
                                 <li><i class="icon-location-pin theme"></i> Tour Guide</li>
@@ -345,7 +345,7 @@
                         <h5 class="mb-1 theme">Love Where Your're Going</h5>
                         <h2><a href="detail-fullwidth.html">Explore Your Life, <span class="theme1"> Travel Where You Want!</span></a></h2>
                         <p>
-                            Steelo Srilanka, your dream getaway is just a step away. From relaxing beaches to thrilling adventures, we’ll take you wherever your heart desires — in comfort and style.
+                            Steelo Tours & Holidays , your dream getaway is just a step away. From relaxing beaches to thrilling adventures, we’ll take you wherever your heart desires — in comfort and style.
                         </p>
                     </div>
                 

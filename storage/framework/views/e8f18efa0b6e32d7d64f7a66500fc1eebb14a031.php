@@ -11,15 +11,15 @@
                     <div class="footer-about">
                         <img style="height:100px" src="royalwin/images/logo.png" alt="">
                         <p class="mt-3 mb-3 white">
-                            Explore the world with STEELO Sri Lanka — personalized, affordable holidays in Sri Lanka and beyond. Your dream journey awaits!
+                            Explore the world with Steelo Tours & Holidays — personalized, affordable holidays in Sri Lanka and beyond. Your dream journey awaits!
                         </p>
                         <ul>
                             
                             <li class="white"><strong>Location :</strong> A/B-1/47, Ranpokunagama,Nittambuwa, Sri Lanka</li>
-                            <li class="white"><strong>Email :</strong> steelosrilanka@gmail.com</li>
-                            <li class="white"><strong>Website :</strong> ....com</li>
+                            <li class="white"><strong>Email :</strong>Info@steelosrilanka.com</li>
+                            <li class="white"><strong>Website :</strong> https://steelosrilanka.com</li>
                             <li class="white"><strong>Contact No :</strong>
-                                +94 77 773 3113</li>
+                                +94 77 773 3113 ,<br> +94 77 463 3113</li>
                         </ul>
                     </div>
                 </div>
@@ -84,7 +84,7 @@
         <div class="container">
             <div class="copyright-inner rounded p-3 d-md-flex align-items-center justify-content-between">
                 <div class="copyright-text">
-                    <a href="https://stepheninnovations.com/ "><span style="color: white; ">2025 Copyright © SteeloSrilanka All Rights Reserved | Powered By STEPHEN</span> <span style="color: red; ">INNOVATIONS</span> <span style="color: white; "> (PVT) LTD</span>
+                    <a href="https://stepheninnovations.com/ "><span style="color: white; ">2025 Copyright © Steelo Tours & Holidays All Rights Reserved | Powered By STEPHEN</span> <span style="color: red; ">INNOVATIONS</span> <span style="color: white; "> (PVT) LTD</span>
                 </div>
                 <div class="social-links">
                     <ul>  
@@ -103,4 +103,6 @@
         </div>
     </div>
     <div id="particles-js"></div>
-</footer><?php /**PATH C:\Users\stefa\Desktop\steloo\eliora_tours\resources\views/royalwingsviews/layouts/footer.blade.php ENDPATH**/ ?>
+</footer>
+
+<?php /**PATH C:\Users\stefa\Desktop\steloo\eliora_tours\resources\views/royalwingsviews/layouts/footer.blade.php ENDPATH**/ ?>

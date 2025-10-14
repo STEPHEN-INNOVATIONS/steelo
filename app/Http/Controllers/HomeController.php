@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\File;
 class HomeController extends Controller
 {
     public function index()
-    {    $title = "Steelo (Pvt) | Home  ";
+    {    $title = "Steelo Tours & Holidays | Home  ";
 
         $tourpackages =File::get(public_path('tours.json'));
         $tours = json_decode($tourpackages, true);
@@ -28,7 +28,7 @@ class HomeController extends Controller
      
     }
     public function terms()
-    { $title = "Steelo (Pvt) | Terms & Conditions  ";
+    { $title = "Steelo Tours & Holidays | Terms & Conditions  ";
         return view('royalwingsviews.termsandconditions')->with('title', $title);
     }
 

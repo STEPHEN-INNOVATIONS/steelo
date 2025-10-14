@@ -338,7 +338,7 @@
                     <div class="trend-content mb-5 pb-2 px-5">
                         <h5 class="mb-1 theme">Love Where Your're Going</h5>
                         <h2><a href="/">Explore Your Life, <span class="theme1"> Travel Where You Want!</span></a></h2>
-                        <p>With STEELO Sri Lanka, your dream getaway is just a step away. From relaxing beaches to thrilling adventures, we’ll take you wherever your heart desires — in comfort and style.</p>
+                        <p>With Steelo Tours & Holidays , your dream getaway is just a step away. From relaxing beaches to thrilling adventures, we’ll take you wherever your heart desires — in comfort and style.</p>
                     </div>
                     <div class="video-button text-center position-relative">
                          <div class="call-button text-center">
@@ -367,17 +367,17 @@
             <div class="row">
                 <div class="col-lg-4 col-md-6 col-sm-12 mb-4 pe-4">
                     <div class="footer-about">
-                        <img style="height:50px" src="<?php echo e(asset('royalwin/images/logo.png')); ?>" alt="image">
+                        <img style="height:100px" src="royalwin/images/logo.png" alt="">
                         <p class="mt-3 mb-3 white">
-                            Explore the world with STEELO Sri Lanka — personalized, affordable holidays in Sri Lanka and beyond. Your dream journey awaits!
+                            Explore the world with Steelo Tours & Holidays — personalized, affordable holidays in Sri Lanka and beyond. Your dream journey awaits!
                         </p>
                         <ul>
                             
-                            <li class="white"><strong>Location :</strong> A/B-1/47, Ranpokunagama,Nittambuwa, Sri Lanka</li>
-                            <li class="white"><strong>Email :</strong> steelosrilanka@gmail.com</li>
-                            <li class="white"><strong>Website :</strong> ....com</li>
+                            <li class="white"><strong>Location :</strong> A/B-1/47, Ranpokunagama , Nittambuwa, Sri Lanka</li>
+                            <li class="white"><strong>Email :</strong> Info@steelosrilanka.com</li>
+                            <li class="white"><strong>Website :</strong> https://steelosrilanka.com</li>
                             <li class="white"><strong>Contact No :</strong>
-                                +94 77 773 3113</li>
+                                +94 77 773 3113 ,<br> +94 77 463 3113</li>
                         </ul>
                     </div>
                 </div>
@@ -442,7 +442,7 @@
         <div class="container">
             <div class="copyright-inner rounded p-3 d-md-flex align-items-center justify-content-between">
                 <div class="copyright-text">
-                    <a href="https://stepheninnovations.com/ "><span style="color: white; ">2025 Copyright © SteeloSrilanka All Rights Reserved | Powered By STEPHEN</span> <span style="color: red; ">INNOVATIONS</span> <span style="color: white; "> (PVT) LTD</span>
+                    <a href="https://stepheninnovations.com/ "><span style="color: white; ">2025 Copyright © Steelo Tours & Holidays All Rights Reserved | Powered By STEPHEN</span> <span style="color: red; ">INNOVATIONS</span> <span style="color: white; "> (PVT) LTD</span>
                 </div>
                 <div class="social-links">
                     <ul>  
