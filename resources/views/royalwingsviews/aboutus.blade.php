@@ -32,8 +32,8 @@
                 <div class="col-lg-6 ps-4">
                     <div class="about-content text-center text-lg-start">
                         <h4 class="theme d-inline-block mb-0">Get To Know Us</h4>
-                        <h2 class="border-b mb-2 pb-1">Welcome to Steelo (Pvt) Ltd – Your Gateway to Unforgettable Journeys!</h2>
-                        <p class="border-b mb-2 pb-2">At Steelo (Pvt) Ltd, we specialize in crafting personalized travel experiences across Sri Lanka. Founded by Kevin Steelman,
+                        <h2 class="border-b mb-2 pb-1">Welcome to Steelo Tours & Holidays– Your Gateway to Unforgettable Journeys!</h2>
+                        <p class="border-b mb-2 pb-2">At Steelo Tours & Holidays, we specialize in crafting personalized travel experiences across Sri Lanka. Founded by Kevin Steelman,
                              a seasoned tourism expert with over 17 years in the aviation industry, our team of National Guides and Chauffeurs is passionate about sharing the
                               rich history, culture, and natural beauty of Sri Lanka with every traveler.<br><br>
 

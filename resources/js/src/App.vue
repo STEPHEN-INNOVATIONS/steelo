@@ -13,7 +13,7 @@
     export default {
         metaInfo: {
             title: 'Admin',
-            titleTemplate: '%s | Steelo (Pvt)'
+            titleTemplate: '%s | Steelo Tours & Holidays'
         },
         components: {
             app: appLayout,

@@ -17,7 +17,7 @@ class BookingController extends Controller
     {
      
       
-    $title = "Steelo (Pvt) | Booking";
+    $title = "Steelo Tours & Holidays | Booking";
 
     // Fetch all packages from the packages table
     $packages = Package::all();
