@@ -66,7 +66,7 @@
 
 <!-- form main starts -->
 <div>
-{{-- <form action="#" method="GET" class="form-main">
+<form action="#" method="GET" class="form-main">
    <div class="section-shape section-shape1 top-0" style="background-image: url('{{ asset('royalwin/images/shape8.png') }}');"></div>
      <div class="container">
        <div class="row align-items-center form-content rounded position-relative ms-5 me-5">
@@ -76,21 +76,18 @@
             <div class="col-lg-10 px-4">
                 <div class="form-content-in d-lg-flex align-items-center">
                     <div class="form-group me-2">
-                <div class="input-box" >
-                    <select class="niceSelect"name="destination">
-                        <option value="1">Negombo</option>
-                        <option value="2">Colombo</option>
-                        <option value="3">Nuwara Eiya</option>
-                        <option value="4">Ella</option>
-                    </select>
-                </div>                            
+                        <div class="input-box">
+                            <input type="text" id="cityInput" name="destination" placeholder="Enter city name" class="form-control">
+                            <div id="cityList" class="list-group position-absolute w-100" style="z-index:9999; max-height:200px; overflow-y:auto;"></div>
+                        </div>
+                                                 
                     </div>
                     <div class="form-group me-2">
                         <div class="input-box">
                             <input type="date" name="date">
                         </div>                            
                     </div>
-                    <div class="form-group me-2">
+                    {{-- <div class="form-group me-2">
                         <div class="input-box">
                             <select class="niceSelect"name="travel_type">
                                 <option value="1">Travel Type</option>
@@ -98,16 +95,18 @@
                                 <option value="3">Family Tour</option>
                             </select>
                         </div>                             
-                    </div>
+                    </div> --}}
                     <div class="form-group me-2">
                         <div class="input-box">
-                            <select class="niceSelect"name="duration">
-                                <option value="1">Tour Duration</option>
-                                <option value="2">5 days</option>
-                                <option value="3">7 Days</option>
+                            <select class="niceSelect" name="title">
+                                <option value="">Tour Name</option>
+                                @foreach($packages as $package)
+                                    <option value="{{ $package->title }}">{{ $package->title }}</option>
+                                @endforeach
                             </select>
                         </div>                             
                     </div>
+                    
                     <div class="form-group mb-0 text-center">
                         <a href="/booking" class="nir-btn w-100"><i class="fa fa-search mr-2"></i> Search Now</a>
                     </form>
@@ -116,7 +115,7 @@
             </div>
         </div>
     </div>
-</div> --}}
+</div>
 <!-- form main ends -->
 
 <!-- about-us starts -->
@@ -480,5 +479,49 @@
     </div>
   </div>
 </div>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    const cities = [
+        'Ampara','Anuradhapura','Avissawella','Badulla','Bandarawela','Batticaloa',
+        'Beruwala','Chavakachcheri','Chilaw','Colombo','Dambulla','Dickoya',
+        'Embilipitiya','Ella','Galle','Gampaha','Hambantota','Haputale','Hikkaduwa',
+        'Habarana','Hatton','Jaffna','Kalmunai','Kalutara','Kandy','Kegalle',
+        'Kilinochchi','Kurunegala','Mannar','Matale','Matara','Monaragala',
+        'Mullaitivu','Negombo','Nuwara Eliya','Panadura','Point Pedro','Polonnaruwa',
+        'Puttalam','Ratnapura','Tangalle','Talawakelle','Trincomalee','Vavuniya',
+        'Weligama','Weeraketiya','Wennappuwa','Yatinuwara','Alawwa','Ambalangoda',
+        'Bentota','Eheliyagoda','Hatton','Ingiriya','Kadawatha','Kalawana',
+        'Kataragama','Madampe','Mahiyanganaya','Maskeliya','Matugama','Meegahatenna',
+        'Minuwangoda','Moraragala','Nawalapitiya','Nikaweratiya','Padukka',
+        'Paranthan','Pelmadulla','Polgahawela','Puliyankulam','Samanthurai','Talawa',
+        'Tangalle','Thambuththegama','Thalawakele','Udupiddy','Valachchenai','Wattegama'
+    ];
+
+    $(document).ready(function(){
+        $('#cityInput').on('input', function() {
+            const value = $(this).val().toLowerCase();
+            let filtered = cities.filter(city => city.toLowerCase().includes(value));
+            filtered.sort();
+
+            let html = '';
+            filtered.forEach(city => {
+                html += `<a href="#" class="list-group-item list-group-item-action city-item">${city}</a>`;
+            });
+            $('#cityList').html(html);
+        });
+
+        $(document).on('click', '.city-item', function(e){
+            e.preventDefault();
+            $('#cityInput').val($(this).text());
+            $('#cityList').html('');
+        });
+
+        $(document).click(function(e) {
+            if(!$(e.target).closest('#cityInput, #cityList').length){
+                $('#cityList').html('');
+            }
+        });
+    });
+</script>
 </body>
 @endsection

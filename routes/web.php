@@ -105,7 +105,7 @@ Route::prefix('/admin')->name('admin.')->group(function () {
 
     Route::get('/booking', [BookingController::class, 'index']);
     Route::post('/booking/store', [BookingController::class, 'store'])->name('booking.store');
-
+    Route::get('/select-city', [HomeController::class, 'showForm'])->name('select.city');
 
 
 
